@@ -1,0 +1,8 @@
+python-chess
+pillow
+scikit-learn
+pandas
+zstandard
+
+# just run command:
+# pip install -r requirements.txt
